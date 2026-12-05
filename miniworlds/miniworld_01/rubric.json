@@ -1,0 +1,7 @@
+{
+  "er": {
+    "entities": 20,
+    "relationships": 30,
+    "attributes": 10
+  }
+}

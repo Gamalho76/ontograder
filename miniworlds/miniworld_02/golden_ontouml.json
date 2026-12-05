@@ -1,0 +1,1480 @@
+{
+  "id": "F3dpOYWGAqACAxJA",
+  "name": "Restaurante",
+  "description": null,
+  "type": "Project",
+  "model": {
+    "id": "F3dpOYWGAqACAxJA_root",
+    "name": "Restaurante",
+    "description": null,
+    "type": "Package",
+    "propertyAssignments": null,
+    "contents": [
+      {
+        "id": "AKrpOYWGAqACAxaC",
+        "name": "Pessoa",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "kind",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "7SWFOYWGAqACAxgu",
+            "name": "cpf",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "a3_pOYWGAqACAxab",
+        "name": "Endereco",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "datatype",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "HkBZOYWGAqACAxbU",
+            "name": "cep",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "abstract"
+        ]
+      },
+      {
+        "id": "9haZOYWGAqACAxa6",
+        "name": "Nome",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "datatype",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "_B2ZOYWGAqACAxbG",
+            "name": "primeiroNome",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "NFuZOYWGAqACAxbK",
+            "name": "sobreNome",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "abstract"
+        ]
+      },
+      {
+        "id": "ubQ5OYWGAqACAxcb",
+        "name": "Cliente",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "role",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "GuuFOYWGAqACAxg4",
+            "name": "codigo",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": false,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "w_45OYWGAqACAxcv",
+        "name": "Atendente",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "role",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "oqBFOYWGAqACAxhC",
+            "name": "matricula",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "mBRFOYWGAqACAxhG",
+            "name": "salario",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "HSJFOYWGAqACAxhK",
+            "name": "telefone",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": false,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "see5OYWGAqACAxdr",
+        "name": "ItemCardápio",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "kind",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "R7wlOYWGAqACAxhi",
+            "name": "codigo",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "PzolOYWGAqACAxhl",
+            "name": "nome",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "704lOYWGAqACAxhp",
+            "name": "preco",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "MNF5OYWGAqACAxeI",
+        "name": "Bebida",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "subkind",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": null,
+        "isExtensional": false,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "hnt5OYWGAqACAxec",
+        "name": "Prato",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "subkind",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": null,
+        "isExtensional": false,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": ".X4FOYWGAqACAxf8",
+        "name": "Mesa",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "kind",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "suFFOYWGAqACAxhU",
+            "name": "numero",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "z_VFOYWGAqACAxhY",
+            "name": "vagas",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "functional-complex"
+        ]
+      },
+      {
+        "id": "4BCFOYWGAqACAxgP",
+        "name": "Pedido",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "relator",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "5B8lOYWGAqACAxhz",
+            "name": "numero",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "FpClOYWGAqACAxh2",
+            "name": "pago",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "IRylOYWGAqACAxh6",
+            "name": "horaInicio",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "NF6lOYWGAqACAxh.",
+            "name": "horaFinal",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "relator"
+        ]
+      },
+      {
+        "id": "vLydOYWGAqACAxjg",
+        "name": "ItemPedido",
+        "description": null,
+        "type": "Class",
+        "propertyAssignments": null,
+        "stereotype": "relator",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "6Mt9OYWGAqACAxl9",
+            "name": "quantidade",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "vQ99OYWGAqACAxmB",
+            "name": "preco",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "_aj9OYWGAqACAxmE",
+            "name": "codigo",
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": null,
+            "propertyType": null,
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ],
+        "isExtensional": null,
+        "isPowertype": null,
+        "order": null,
+        "literals": null,
+        "restrictedTo": [
+          "relator"
+        ]
+      },
+      {
+        "id": "rL85OYWGAqACAxdH",
+        "name": null,
+        "description": null,
+        "type": "Generalization",
+        "propertyAssignments": null,
+        "general": {
+          "id": "AKrpOYWGAqACAxaC",
+          "type": "Class"
+        },
+        "specific": {
+          "id": "ubQ5OYWGAqACAxcb",
+          "type": "Class"
+        }
+      },
+      {
+        "id": "A1K5OYWGAqACAxdf",
+        "name": null,
+        "description": null,
+        "type": "Generalization",
+        "propertyAssignments": null,
+        "general": {
+          "id": "AKrpOYWGAqACAxaC",
+          "type": "Class"
+        },
+        "specific": {
+          "id": "w_45OYWGAqACAxcv",
+          "type": "Class"
+        }
+      },
+      {
+        "id": "k8T5OYWGAqACAxel",
+        "name": null,
+        "description": null,
+        "type": "Generalization",
+        "propertyAssignments": null,
+        "general": {
+          "id": "see5OYWGAqACAxdr",
+          "type": "Class"
+        },
+        "specific": {
+          "id": "MNF5OYWGAqACAxeI",
+          "type": "Class"
+        }
+      },
+      {
+        "id": "BJv5OYWGAqACAxfb",
+        "name": null,
+        "description": null,
+        "type": "Generalization",
+        "propertyAssignments": null,
+        "general": {
+          "id": "see5OYWGAqACAxdr",
+          "type": "Class"
+        },
+        "specific": {
+          "id": "hnt5OYWGAqACAxec",
+          "type": "Class"
+        }
+      },
+      {
+        "id": "3yBlOYWGAqACAxiX",
+        "name": "acontece",
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": null,
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "3yBlOYWGAqACAxiY",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": ".X4FOYWGAqACAxf8",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "3yBlOYWGAqACAxia",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "0..*",
+            "propertyType": {
+              "id": "4BCFOYWGAqACAxgP",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "cExdOYWGAqACAxkP",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": "mediation",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "cExdOYWGAqACAxkQ",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1..*",
+            "propertyType": {
+              "id": "4BCFOYWGAqACAxgP",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "cExdOYWGAqACAxkS",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": true,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "w_45OYWGAqACAxcv",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "wkFdOYWGAqACAxkg",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": "mediation",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "wkFdOYWGAqACAxkh",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1..*",
+            "propertyType": {
+              "id": "4BCFOYWGAqACAxgP",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "wkFdOYWGAqACAxkj",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": true,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "ubQ5OYWGAqACAxcb",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "MGndOYWGAqACAxlC",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": "mediation",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "MGndOYWGAqACAxlD",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "0..*",
+            "propertyType": {
+              "id": "vLydOYWGAqACAxjg",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "MGndOYWGAqACAxlF",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": true,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "see5OYWGAqACAxdr",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "Y.e9OYWGAqACAxlr",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": "mediation",
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "Y.e9OYWGAqACAxls",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1..*",
+            "propertyType": {
+              "id": "vLydOYWGAqACAxjg",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "Y.e9OYWGAqACAxlu",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": true,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "4BCFOYWGAqACAxgP",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "SM5vOYWGAqACAzP3",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": null,
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "SM5vOYWGAqACAzP4",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "9haZOYWGAqACAxa6",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "SM5vOYWGAqACAzP6",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "AKrpOYWGAqACAxaC",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      },
+      {
+        "id": "_J1vOYWGAqACAzQK",
+        "name": null,
+        "description": null,
+        "type": "Relation",
+        "propertyAssignments": null,
+        "stereotype": null,
+        "isAbstract": false,
+        "isDerived": false,
+        "properties": [
+          {
+            "id": "_J1vOYWGAqACAzQL",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "1",
+            "propertyType": {
+              "id": "AKrpOYWGAqACAxaC",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          },
+          {
+            "id": "_J1vOYWGAqACAzQN",
+            "name": null,
+            "description": null,
+            "type": "Property",
+            "propertyAssignments": null,
+            "stereotype": null,
+            "isDerived": false,
+            "isReadOnly": false,
+            "isOrdered": false,
+            "cardinality": "0..1",
+            "propertyType": {
+              "id": "a3_pOYWGAqACAxab",
+              "type": "Class"
+            },
+            "subsettedProperties": null,
+            "redefinedProperties": null,
+            "aggregationKind": "NONE"
+          }
+        ]
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "id": "QazpOYWGAqACAxZq",
+      "name": "Restaurate",
+      "description": null,
+      "type": "Diagram",
+      "owner": {
+        "id": "F3dpOYWGAqACAxJA_root",
+        "type": "Package"
+      },
+      "contents": [
+        {
+          "id": "hnt5OYWGAqACAxeb",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "hnt5OYWGAqACAxec",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "hnt5OYWGAqACAxeb_shape",
+            "type": "Rectangle",
+            "x": 525,
+            "y": 1120,
+            "width": 162,
+            "height": 77
+          }
+        },
+        {
+          "id": "rL85OYWGAqACAxdI",
+          "type": "GeneralizationView",
+          "modelElement": {
+            "id": "rL85OYWGAqACAxdH",
+            "type": "Generalization"
+          },
+          "shape": {
+            "id": "rL85OYWGAqACAxdI_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 449,
+                "y": 283
+              },
+              {
+                "x": 449,
+                "y": 358
+              }
+            ]
+          },
+          "source": {
+            "id": "AKrpOYWGAqACAxaB",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "ubQ5OYWGAqACAxca",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "see5OYWGAqACAxdq",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "see5OYWGAqACAxdr",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "see5OYWGAqACAxdq_shape",
+            "type": "Rectangle",
+            "x": 432,
+            "y": 937,
+            "width": 165,
+            "height": 93
+          }
+        },
+        {
+          "id": "_yBlOYWGAqACAxic",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "3yBlOYWGAqACAxiX",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "_yBlOYWGAqACAxic_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 271,
+                "y": 621
+              },
+              {
+                "x": 392,
+                "y": 621
+              }
+            ]
+          },
+          "source": {
+            "id": ".X4FOYWGAqACAxf7",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "4BCFOYWGAqACAxgO",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "vLydOYWGAqACAxjf",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "vLydOYWGAqACAxjg",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "vLydOYWGAqACAxjf_shape",
+            "type": "Rectangle",
+            "x": 407,
+            "y": 770,
+            "width": 200,
+            "height": 107
+          }
+        },
+        {
+          "id": "4BCFOYWGAqACAxgO",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "4BCFOYWGAqACAxgP",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "4BCFOYWGAqACAxgO_shape",
+            "type": "Rectangle",
+            "x": 391,
+            "y": 554,
+            "width": 241,
+            "height": 142
+          }
+        },
+        {
+          "id": "AKrpOYWGAqACAxaB",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "AKrpOYWGAqACAxaC",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "AKrpOYWGAqACAxaB_shape",
+            "type": "Rectangle",
+            "x": 405,
+            "y": 167,
+            "width": 202,
+            "height": 115
+          }
+        },
+        {
+          "id": "OGndOYWGAqACAxlH",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "MGndOYWGAqACAxlC",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "OGndOYWGAqACAxlH_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 522,
+                "y": 878
+              },
+              {
+                "x": 522,
+                "y": 937
+              }
+            ]
+          },
+          "source": {
+            "id": "vLydOYWGAqACAxjf",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "see5OYWGAqACAxdq",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "Yp1vOYWGAqACAzQP",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "_J1vOYWGAqACAzQK",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "Yp1vOYWGAqACAzQP_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 403,
+                "y": 219
+              },
+              {
+                "x": 283,
+                "y": 219
+              },
+              {
+                "x": 283,
+                "y": 256
+              }
+            ]
+          },
+          "source": {
+            "id": "AKrpOYWGAqACAxaB",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "a3_pOYWGAqACAxaa",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": ".X4FOYWGAqACAxf7",
+          "type": "ClassView",
+          "modelElement": {
+            "id": ".X4FOYWGAqACAxf8",
+            "type": "Class"
+          },
+          "shape": {
+            "id": ".X4FOYWGAqACAxf7_shape",
+            "type": "Rectangle",
+            "x": 106,
+            "y": 571,
+            "width": 165,
+            "height": 108
+          }
+        },
+        {
+          "id": "cExdOYWGAqACAxkU",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "cExdOYWGAqACAxkP",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "cExdOYWGAqACAxkU_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 615,
+                "y": 554
+              },
+              {
+                "x": 615,
+                "y": 478
+              }
+            ]
+          },
+          "source": {
+            "id": "4BCFOYWGAqACAxgO",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "w_45OYWGAqACAxcu",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "xJv5OYWGAqACAxfc",
+          "type": "GeneralizationView",
+          "modelElement": {
+            "id": "BJv5OYWGAqACAxfb",
+            "type": "Generalization"
+          },
+          "shape": {
+            "id": "xJv5OYWGAqACAxfc_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 589,
+                "y": 1031
+              },
+              {
+                "x": 589,
+                "y": 1121
+              }
+            ]
+          },
+          "source": {
+            "id": "see5OYWGAqACAxdq",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "hnt5OYWGAqACAxeb",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "a3_pOYWGAqACAxaa",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "a3_pOYWGAqACAxab",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "a3_pOYWGAqACAxaa_shape",
+            "type": "Rectangle",
+            "x": 165,
+            "y": 257,
+            "width": 141,
+            "height": 78
+          }
+        },
+        {
+          "id": "w_45OYWGAqACAxcu",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "w_45OYWGAqACAxcv",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "w_45OYWGAqACAxcu_shape",
+            "type": "Rectangle",
+            "x": 522,
+            "y": 359,
+            "width": 177,
+            "height": 119
+          }
+        },
+        {
+          "id": "MkFdOYWGAqACAxkl",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "wkFdOYWGAqACAxkg",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "MkFdOYWGAqACAxkl_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 408,
+                "y": 554
+              },
+              {
+                "x": 408,
+                "y": 478
+              }
+            ]
+          },
+          "source": {
+            "id": "4BCFOYWGAqACAxgO",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "ubQ5OYWGAqACAxca",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "w1K5OYWGAqACAxdg",
+          "type": "GeneralizationView",
+          "modelElement": {
+            "id": "A1K5OYWGAqACAxdf",
+            "type": "Generalization"
+          },
+          "shape": {
+            "id": "w1K5OYWGAqACAxdg_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 567,
+                "y": 283
+              },
+              {
+                "x": 567,
+                "y": 358
+              }
+            ]
+          },
+          "source": {
+            "id": "AKrpOYWGAqACAxaB",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "w_45OYWGAqACAxcu",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "Y.e9OYWGAqACAxlw",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "Y.e9OYWGAqACAxlr",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "Y.e9OYWGAqACAxlw_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 521,
+                "y": 770
+              },
+              {
+                "x": 521,
+                "y": 699
+              }
+            ]
+          },
+          "source": {
+            "id": "vLydOYWGAqACAxjf",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "4BCFOYWGAqACAxgO",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "9haZOYWGAqACAxa5",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "9haZOYWGAqACAxa6",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "9haZOYWGAqACAxa5_shape",
+            "type": "Rectangle",
+            "x": 165,
+            "y": 38,
+            "width": 141,
+            "height": 78
+          }
+        },
+        {
+          "id": "ubQ5OYWGAqACAxca",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "ubQ5OYWGAqACAxcb",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "ubQ5OYWGAqACAxca_shape",
+            "type": "Rectangle",
+            "x": 311,
+            "y": 359,
+            "width": 177,
+            "height": 119
+          }
+        },
+        {
+          "id": "M8T5OYWGAqACAxem",
+          "type": "GeneralizationView",
+          "modelElement": {
+            "id": "k8T5OYWGAqACAxel",
+            "type": "Generalization"
+          },
+          "shape": {
+            "id": "M8T5OYWGAqACAxem_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 450,
+                "y": 1031
+              },
+              {
+                "x": 450,
+                "y": 1121
+              }
+            ]
+          },
+          "source": {
+            "id": "see5OYWGAqACAxdq",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "MNF5OYWGAqACAxeH",
+            "type": "ClassView"
+          }
+        },
+        {
+          "id": "MNF5OYWGAqACAxeH",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "MNF5OYWGAqACAxeI",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "MNF5OYWGAqACAxeH_shape",
+            "type": "Rectangle",
+            "x": 327,
+            "y": 1120,
+            "width": 162,
+            "height": 77
+          }
+        },
+        {
+          "id": "SM5vOYWGAqACAzP8",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "SM5vOYWGAqACAzP3",
+            "type": "Relation"
+          },
+          "shape": {
+            "id": "SM5vOYWGAqACAzP8_path",
+            "type": "Path",
+            "points": [
+              {
+                "x": 283,
+                "y": 117
+              },
+              {
+                "x": 283,
+                "y": 174
+              },
+              {
+                "x": 403,
+                "y": 174
+              }
+            ]
+          },
+          "source": {
+            "id": "9haZOYWGAqACAxa5",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "AKrpOYWGAqACAxaB",
+            "type": "ClassView"
+          }
+        }
+      ]
+    }
+  ]
+}

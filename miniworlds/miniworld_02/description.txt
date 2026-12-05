@@ -1,0 +1,3 @@
+Sistema de Restaurante
+
+Gabaritos disponíveis: ER (ERDPlus) - Mesa, Pedido, Atendente, Cliente, Bebida, Prato; OntoUML (Visual Paradigm).

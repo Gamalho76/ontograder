@@ -1,0 +1,26 @@
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Segredos (NUNCA versionar)
+.env
+.env.*
+!.env.example
+
+# Artefatos locais de teste / rascunho
+llm_teste_saida.md
+run_out.txt
+run_err.txt
+rascunho.jpeg
+*.log
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

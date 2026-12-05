@@ -1,0 +1,4 @@
+Sistema de Hospedagem
+
+Gabarito disponível: ER (ERDPlus) - Cliente, Reserva, Quarto, Estabelecimento, Gerente.
+Gabarito disponível: OntoUML (Visual Paradigm).

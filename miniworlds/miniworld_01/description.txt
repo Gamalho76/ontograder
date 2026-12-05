@@ -1,0 +1,5 @@
+Sistema Acadêmico
+
+Gabarito disponível: ER (ERDPlus) - Curso, Matéria, Aluno, Professor, Disciplina.
+Gabarito disponível: OntoUML (Visual Paradigm).
+Amostra de aluno para teste: student_samples/student_er.json
